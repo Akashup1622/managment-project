@@ -53,7 +53,7 @@ function EnquiryForm() {
 
 
 
-      <div className="flex flex-1">
+      <div className="flex flex-col md:flex-row flex-1">
 
         <Sidebar menuItems={sidebarItems} active="/student/enquiry" />
 
@@ -67,7 +67,7 @@ function EnquiryForm() {
             </h2>
 
             {/* Session & Date */}
-            <div className="flex gap-4 mb-3">
+            <div className="flex flex-col sm:flex-row gap-4 mb-3">
               <div className="flex-1">
                 <label className="block text-xs mb-1">Session</label>
                 <select
@@ -246,7 +246,7 @@ function EnquiryForm() {
             </div>
 
             {/* Buttons */}
-            <div className="flex gap-4 justify-center border-t border-gray-200 pt-4">
+            <div className="flex flex-wrap gap-4 justify-center border-t border-gray-200 pt-4">
               <button
                 onClick={handleSave}
                 className="bg-green-600 text-white px-8 py-2 text-sm hover:bg-green-700"

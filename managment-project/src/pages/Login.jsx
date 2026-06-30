@@ -8,11 +8,11 @@ function Login() {
   const navigate = useNavigate()
 
   return (
-    <div className="min-h-screen bg-green-100 flex items-center justify-center">
-      <div className="bg-white border border-gray-300 flex" style={{ width: "650px" }}>
+    <div className="min-h-screen bg-green-100 flex items-center justify-center p-4">
+      <div className="bg-white border border-gray-300 flex flex-col md:flex-row w-full max-w-3xl overflow-hidden rounded-lg shadow-sm">
 
         {/* Left Side - Image */}
-        <div className="bg-green-200 w-1/2 flex flex-col items-center justify-center p-6">
+        <div className="bg-green-200 w-full md:w-1/2 flex flex-col items-center justify-center p-6">
           <img
             src={loginImg}
             alt="Student"
@@ -24,7 +24,7 @@ function Login() {
         </div>
 
         {/* Right Side - Form */}
-        <div className="w-1/2 p-8 flex flex-col items-center">
+        <div className="w-full md:w-1/2 p-8 flex flex-col items-center">
           <h2 className="text-green-700 font-bold text-lg mb-6">USER LOGIN</h2>
 
           <div className="w-full mb-3">

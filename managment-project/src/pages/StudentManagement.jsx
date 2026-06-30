@@ -24,7 +24,7 @@ function StudentManagement() {
 
 
 
-      <div className="flex flex-1">
+      <div className="flex flex-col md:flex-row flex-1">
 
         <Sidebar menuItems={sidebarItems} active="/student" />
 
