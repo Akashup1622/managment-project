@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
+import loginImg from "../assets/images (1).jpg"
 
 function Login() {
   const [username, setUsername] = useState("")
@@ -13,9 +14,9 @@ function Login() {
         {/* Left Side - Image */}
         <div className="bg-green-200 w-1/2 flex flex-col items-center justify-center p-6">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png"
+            src={loginImg}
             alt="Student"
-            className="w-36"
+            className="w-36 rounded-lg object-cover"
           />
           <p className="text-green-800 font-semibold mt-3 text-sm text-center">
             Welcome to School System

@@ -1,5 +1,6 @@
 import Sidebar from "../components/Sidebar"
-import Topbar from "../components/Topbar"
+import dashImg from "../assets/download 1.jpg"
+
 
 const sidebarItems = [
   { label: "Student", path: "/student" },
@@ -33,7 +34,7 @@ function Dashboard() {
   return (
     <div className="flex flex-col min-h-screen">
 
-      <Topbar title="SCHOOL MANAGEMENT SYSTEM" subMenus={topMenus} />
+
 
       <div className="flex flex-1">
 
@@ -43,9 +44,9 @@ function Dashboard() {
         <div className="flex-1 bg-blue-100 flex flex-col items-center justify-center">
 
           <img
-            src="https://cdn-icons-png.flaticon.com/512/2082/2082037.png"
+            src={dashImg}
             alt="school"
-            className="w-24 mb-4"
+            className="w-64 mb-4 rounded-lg object-cover shadow-sm"
           />
           <h1 className="text-blue-900 font-bold text-2xl">CodeShape Software Solutions Pvt Ltd</h1>
           <p className="text-blue-700 text-sm mt-2">Management System</p>

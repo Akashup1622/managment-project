@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import Sidebar from "../components/Sidebar"
-import Topbar from "../components/Topbar"
+
 
 const sidebarItems = [
   { label: "Enquiry", path: "/student/enquiry" },
@@ -51,7 +51,7 @@ function EnquiryForm() {
   return (
     <div className="flex flex-col min-h-screen">
 
-      <Topbar title="STUDENT MANAGEMENT" subMenus={topMenus} />
+
 
       <div className="flex flex-1">
 

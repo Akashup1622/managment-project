@@ -1,6 +1,8 @@
 import { useNavigate } from "react-router-dom"
 import Sidebar from "../components/Sidebar"
-import Topbar from "../components/Topbar"
+import studentImg from "../assets/images (2).jpg"
+// import Topbar from "../components/Topbar"
+// import Topbar from "../components/TopBar"
 
 const sidebarItems = [
   { label: "Enquiry", path: "/student/enquiry" },
@@ -20,7 +22,7 @@ function StudentManagement() {
   return (
     <div className="flex flex-col min-h-screen">
 
-      <Topbar title="STUDENT MANAGEMENT" subMenus={topMenus} />
+
 
       <div className="flex flex-1">
 
@@ -30,9 +32,9 @@ function StudentManagement() {
         <div className="flex-1 bg-blue-100 flex flex-col items-center justify-center">
 
           <img
-            src="https://cdn-icons-png.flaticon.com/512/1534/1534938.png"
+            src={studentImg}
             alt="students"
-            className="w-28 mb-4"
+            className="w-64 mb-4 rounded-lg object-cover shadow-sm"
           />
           <h1 className="text-blue-900 font-bold text-2xl">STUDENT MANAGEMENT</h1>
           <p className="text-gray-500 text-sm mt-2">Click on a menu item from the left to open a section</p>
